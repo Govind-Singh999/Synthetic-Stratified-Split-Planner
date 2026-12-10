@@ -1,0 +1,35 @@
+Python 3.13.5
+test_bad_schema (test_main.Tests.test_bad_schema) ... ok
+test_cli (test_main.Tests.test_cli) ... ok
+test_cli_invalid (test_main.Tests.test_cli_invalid) ... ok
+test_invalid_0 (test_main.Tests.test_invalid_0) ... ok
+test_invalid_1 (test_main.Tests.test_invalid_1) ... ok
+test_invalid_2 (test_main.Tests.test_invalid_2) ... ok
+test_stratification_and_order_invariance (test_main.Tests.test_stratification_and_order_invariance) ... ok
+test_valid_0 (test_main.Tests.test_valid_0) ... ok
+test_valid_1 (test_main.Tests.test_valid_1) ... ok
+test_valid_2 (test_main.Tests.test_valid_2) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.832s
+
+OK
+
+CLI example exit 0; output matched expected JSON.
+{
+  "train": [],
+  "test": [
+    "case-1",
+    "case-2"
+  ],
+  "by_label": {
+    "a": {
+      "train": 0,
+      "test": 1
+    },
+    "b": {
+      "train": 0,
+      "test": 1
+    }
+  }
+}

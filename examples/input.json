@@ -1,0 +1,14 @@
+{
+  "seed": "s",
+  "test_percent": 100,
+  "records": [
+    {
+      "id": "case-2",
+      "label": "a"
+    },
+    {
+      "id": "case-1",
+      "label": "b"
+    }
+  ]
+}
